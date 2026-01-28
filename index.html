@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional portfolio of Andie Adrian Maquinay Entong - BS Computer Science Student at Western Mindanao State University">
+    <title>Andie Entong - Aspiring Developer</title>
+    
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">AAE</a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                <span class="theme-icon"></span>
+            </button>
+            <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle menu">
+                <span class="hamburger"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Animated Background -->
+    <section id="home" class="hero">
+        <!-- Animated Background -->
+        <div class="animated-bg">
+            <div class="floating-shape shape-1"></div>
+            <div class="floating-shape shape-2"></div>
+            <div class="floating-shape shape-3"></div>
+            <div class="floating-shape shape-4"></div>
+            <div class="floating-shape shape-5"></div>
+            <div class="gradient-orb orb-1"></div>
+            <div class="gradient-orb orb-2"></div>
+            <div class="gradient-orb orb-3"></div>
+            <div class="particle-field"></div>
+        </div>
+        
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-content">
+                    <div class="hero-badge">Available for OJT opportunities</div>
+                    <h1 class="hero-title">
+                        <span class="title-line">Andie Adrian M. Entong</span>
+                    </h1>
+                    <p class="hero-role">BS Computer Science Student</p>
+                    <p class="hero-description">
+                        Motivated and detail-oriented Computer Science student seeking On-the-Job Training 
+                        opportunity to apply technical skills in web development, software development, and 
+                        database management while contributing to organizational goals and gaining practical industry experience.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn btn-primary">View My Work</a>
+                        <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                    </div>
+                </div>
+                <div class="hero-profile">
+                    <div class="profile-frame">
+                        <div class="profile-image-wrapper">
+                            <!-- OPTION 1: Using local image file -->
+                            <!-- Replace "images/profile.jpg" with your actual image path -->
+                            <img src="images/profile.jpg" 
+                                 alt="Andie Adrian M. Entong" 
+                                 class="profile-image"
+                                 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            
+                            <!-- FALLBACK: SVG placeholder (shows if image fails to load) -->
+                            <div class="profile-placeholder" style="display: none;">
+                                <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                                    <circle cx="100" cy="75" r="35" fill="var(--accent-primary)"/>
+                                    <path d="M40 150 Q40 110, 100 110 Q160 110, 160 150 L160 200 L40 200 Z" fill="var(--accent-primary)"/>
+                                </svg>
+                            </div>
+                            
+                            <!-- Animated rings around profile -->
+                            <div class="profile-ring ring-1"></div>
+                            <div class="profile-ring ring-2"></div>
+                            <div class="profile-ring ring-3"></div>
+                        </div>
+                    </div>
+                    <div class="profile-status">
+                        <span class="status-dot"></span>
+                        <span class="status-text">Open to OJT opportunities</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="animated-bg-subtle">
+            <div class="wave-line wave-1"></div>
+            <div class="wave-line wave-2"></div>
+        </div>
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Who I Am</span>
+                <h2 class="section-title">About Me</h2>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="about-intro">
+                        I'm a passionate Computer Science student at Western Mindanao State University, 
+                        specializing in web development and software engineering.
+                    </p>
+                    <p>
+                        My journey in computer science has equipped me with strong foundations in programming, 
+                        database management, and software development. Through academic projects and hands-on 
+                        experience, I've developed proficiency in multiple programming languages and frameworks.
+                    </p>
+                    <p>
+                        I believe in creating clean, functional, and user-friendly applications that solve real-world 
+                        problems. My approach combines technical excellence with attention to user experience, 
+                        ensuring that every project I work on delivers both functionality and aesthetic appeal.
+                    </p>
+                    <p>
+                        Currently, I'm seeking On-the-Job Training opportunities where I can apply my skills, 
+                        learn from experienced professionals, and contribute to meaningful projects that make a difference.
+                    </p>
+                    <div class="about-actions">
+                        <a href="assets/resume/resume.pdf" download class="btn btn-outline">
+                            Download Resume
+                        </a>
+                    </div>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <div class="stat-number">3</div>
+                        <div class="stat-label">Academic Projects</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">10+</div>
+                        <div class="stat-label">Technologies Learned</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">2</div>
+                        <div class="stat-label">Certifications</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">100%</div>
+                        <div class="stat-label">Dedication</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="animated-bg-grid"></div>
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">My Expertise</span>
+                <h2 class="section-title">Skills & Technologies</h2>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3 class="category-title">Programming Languages</h3>
+                    <div class="skill-list">
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">Java</span>
+                        <span class="skill-tag">C++</span>
+                        <span class="skill-tag">C#</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">PHP</span>
+                        <span class="skill-tag">SQL</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3 class="category-title">Web Development</h3>
+                    <div class="skill-list">
+                        <span class="skill-tag">HTML5</span>
+                        <span class="skill-tag">CSS3</span>
+                        <span class="skill-tag">React</span>
+                        <span class="skill-tag">Angular</span>
+                        <span class="skill-tag">Laravel</span>
+                        <span class="skill-tag">Node.js</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3 class="category-title">Database Management</h3>
+                    <div class="skill-list">
+                        <span class="skill-tag">MySQL</span>
+                        <span class="skill-tag">PostgreSQL</span>
+                        <span class="skill-tag">MongoDB</span>
+                        <span class="skill-tag">SQL Server</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3 class="category-title">Tools & Platforms</h3>
+                    <div class="skill-list">
+                        <span class="skill-tag">Visual Studio Code</span>
+                        <span class="skill-tag">Git/GitHub</span>
+                        <span class="skill-tag">Figma</span>
+                        <span class="skill-tag">Adobe Creative Suite</span>
+                        <span class="skill-tag">Android Studio</span>
+                        <span class="skill-tag">Google Workspace</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Featured Work</span>
+                <h2 class="section-title">Academic Projects</h2>
+            </div>
+            <div class="projects-grid" id="projectsGrid">
+                <!-- Projects will be dynamically inserted here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="animated-bg-radial"></div>
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Get In Touch</span>
+                <h2 class="section-title">Let's Work Together</h2>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <p class="contact-intro">
+                        I'm always interested in hearing about new opportunities and projects. 
+                        Whether you have a question or want to discuss OJT opportunities, feel free to reach out.
+                    </p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <span class="contact-label">Email</span>
+                            <a href="mailto:ae202402928@wmsu.edu.ph" class="contact-value">ae202402928@wmsu.edu.ph</a>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-label">Phone</span>
+                            <a href="tel:+639284833746" class="contact-value">+63-928-483-3746</a>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-label">Location</span>
+                            <span class="contact-value">St. Ignatius Subdivision, Cotabato Rd, Brgy Tetuan, Zamboanga City</span>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://github.com/Mnlf48" target="_blank" rel="noopener" class="social-link">GitHub</a>
+                        <a href="https://www.linkedin.com/in/andie-entong-b270643a8/" target="_blank" rel="noopener" class="social-link">LinkedIn</a>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name" class="form-label">Name</label>
+                        <input type="text" id="name" name="name" class="form-input" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email" class="form-label">Email</label>
+                        <input type="email" id="email" name="email" class="form-input" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject" class="form-label">Subject</label>
+                        <input type="text" id="subject" name="subject" class="form-input" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message" class="form-label">Message</label>
+                        <textarea id="message" name="message" rows="5" class="form-input" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                    <div class="form-status" id="formStatus"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p class="footer-text">&copy; 2026 Andie Adrian M. Entong. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#home" class="footer-link">Back to Top</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="data/projects.js"></script>
+    <script src="js/theme.js"></script>
+    <script src="js/form.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/animations.js"></script>
+</body>
+</html>
